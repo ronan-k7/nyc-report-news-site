@@ -1727,5 +1727,306 @@
       }
     ],
     "primarySourceIndex": 1
+  },
+  { 
+    "id": 23,
+    "category": "puerto rico",
+    "articleType": "pardons-scrutiny",
+    "editorialLabel": "News Report",
+    "slug": "puerto-rico-corruption-case-behind-pardons-under-scrutiny",
+    "seoTitle": "Puerto Rico Pardons: Corruption Case Under New Scrutiny",
+    "title": "Puerto Rico Pardons: Corruption Case Under New Scrutiny",
+    "headline": "The Puerto Rico Corruption Case Behind the Pardons Under Scrutiny",
+    "shortdescription": "Wanda Vázquez Garced, Julio Herrera Velutini and Mark Rossini were pardoned after misdemeanor pleas. Nine months later, new reporting revives scrutiny.",
+    "metaDescription": "Wanda Vázquez Garced, Julio Herrera Velutini and Mark Rossini were pardoned after misdemeanor pleas. Nine months later, new reporting revives scrutiny.",
+    "author": "Roy J. Miles",
+    "date": "2026-11-30",
+    "image": "/images/puerto-rico-corruption-case-behind-pardons-under-scrutiny.webp",
+    "alt": "Composite image of the three defendants in the Puerto Rico pardons case in front of the Puerto Rico Capitol and the Puerto Rican flag",
+    "imageCaption": "The federal case against Wanda Vázquez Garced, Julio Herrera Velutini and Mark Rossini ended in misdemeanor pleas and presidential pardons.",
+    "dek": "The federal case against Wanda Vázquez Garced, Julio Herrera Velutini and Mark Rossini ended after misdemeanor guilty pleas and two rounds of presidential pardons. Nine months after the clemency decision, reporting on a donation pledge and an employment contract returned the case to public scrutiny.",
+    "lede": "In August 2022, the Department of Justice announced a federal indictment against former Puerto Rico Governor Wanda Vázquez Garced, Italian-Venezuelan banker Julio Herrera Velutini and former FBI agent Mark Rossini, who had advised the banker. Prosecutors alleged that Herrera Velutini offered financial support to the then-governor’s campaign in exchange for favorable treatment for Bancrédito International Bank & Trust Corporation, which Puerto Rico’s Office of the Commissioner of Financial Institutions (OCIF) regulated. What followed was more than three years of litigation over a corruption case in which the prosecution was unable to prove the original charges.",
+    "keyPoints": [
+      {
+        "label": "The case",
+        "text": "Prosecutors alleged Herrera Velutini offered financial support to then-Governor Vázquez’s campaign in exchange for favorable treatment for Bancrédito. The defendants rejected that account."
+      },
+      {
+        "label": "How it ended",
+        "text": "The prosecution was unable to prove the original charges. The three defendants pleaded guilty to a campaign-finance misdemeanor and received presidential pardons on January 15 and January 20, 2026."
+      },
+      {
+        "label": "Why it’s back",
+        "text": "Reporting by The Washington Post and The New York Times on a ballroom pledge and an employment contract revived scrutiny. Neither report established that donations or payments secured the pardons."
+      }
+    ],
+    "timeline": [
+      {
+        "date": "Aug. 2022",
+        "text": "The Justice Department announces a federal indictment against Vázquez Garced, Herrera Velutini and Rossini."
+      },
+      {
+        "date": "Mid-2025",
+        "text": "Defense lawyers raise alleged irregularities with the Justice Department, which refers them to the White House Counsel."
+      },
+      {
+        "date": "Jan. 15 and 20, 2026",
+        "text": "Trump pardons all three defendants, then signs a second pardon for each."
+      },
+      {
+        "date": "Oct.–Nov. 2026",
+        "text": "The Post and the Times report on a ballroom pledge and a contract; the Times reports its termination on Nov. 10."
+      }
+    ],
+    "people": [
+      {
+        "name": "Wanda Vázquez Garced",
+        "role": "Former governor of Puerto Rico; indicted in 2022, pleaded guilty to a campaign-finance misdemeanor and was pardoned.",
+        "image": "/images/puerto-rico-pardons-case/wanda-vazquez-garced.webp",
+        "alt": "Wanda Vázquez Garced"
+      },
+      {
+        "name": "Julio Herrera Velutini",
+        "role": "Italian-Venezuelan banker; prosecutors alleged he sought favorable treatment for Bancrédito.",
+        "image": "/images/puerto-rico-pardons-case/julio-herrera-velutini.webp",
+        "alt": "Julio Herrera Velutini"
+      },
+      {
+        "name": "Mark Rossini",
+        "role": "Former FBI agent who advised the banker; says the case was politically motivated.",
+        "image": "/images/puerto-rico-pardons-case/mark-rossini.webp",
+        "alt": "Mark Rossini"
+      }
+    ],
+    "glance": [
+      {
+        "label": "Jurisdiction",
+        "value": "Federal court, Puerto Rico"
+      },
+      {
+        "label": "Charges",
+        "value": "Original corruption charges, unproven; campaign-finance misdemeanor, 52 U.S.C. § 30121"
+      },
+      {
+        "label": "Resolution",
+        "value": "Guilty pleas to the misdemeanor"
+      },
+      {
+        "label": "Pardons",
+        "value": "Jan. 15 and Jan. 20, 2026"
+      },
+      {
+        "label": "Current status",
+        "value": "Renewed scrutiny after Oct.–Nov. 2026 reporting"
+      }
+    ],
+    "sections": [
+      {
+        "id": "prosecutions-case-defense-timeline",
+        "heading": "The prosecution’s case and the defense’s timeline",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Prosecutors alleged that Vázquez replaced OCIF Commissioner George Joyner with someone previously connected to the bank as part of an exchange of favors. The defendants rejected that account from the outset. Vázquez’s attorneys argued that the decision to replace Joyner had already been made in November 2019, as part of an administrative reorganization, before the contacts the prosecution identified as the origin of the alleged agreement. That sequence undercut a central part of the prosecution’s case. [[cite:defense-motion]]"
+          },
+          {
+            "type": "image",
+            "variant": "side",
+            "src": "/images/puerto-rico-pardons-case/puerto-rico-capitol.webp",
+            "alt": "The Puerto Rico Capitol building in San Juan with the U.S. and Puerto Rican flags flying outside",
+            "caption": "The Puerto Rico Capitol in San Juan.",
+            "width": 1200,
+            "height": 717
+          },
+          {
+            "type": "p",
+            "text": "Rossini said that Herrera Velutini repeatedly sought a fair and honest audit by professionals. He put the cost of hiring outside auditors at hundreds of thousands of dollars, if not millions, and said the firms concluded that the bank was operating properly. In Rossini’s account, OCIF continued to ask absurd and redundant questions, and he said the case file documented his contention that its audits were conducted unfairly."
+          },
+          {
+            "type": "image",
+            "variant": "wide",
+            "src": "/images/puerto-rico-pardons-case/bancredito-financial-regulation.webp",
+            "alt": "A black sculpture of a horse on a plinth bearing the Bancrédito name outside the bank’s building",
+            "caption": "Bancrédito International Bank & Trust Corporation was regulated by OCIF, Puerto Rico’s financial-institutions commissioner.",
+            "width": 1600,
+            "height": 1067
+          },
+          {
+            "type": "p",
+            "text": "The litigation involved motions, hearings and disputes over how to interpret the evidence. Rossini’s attorneys argued that prosecutors had failed to supply metadata they considered essential to processing the evidence efficiently. The original account quotes a case file passage describing public ridicule, professional ostracism and personal threats for Vázquez after the government’s press conference. It presents the pardon as an institutional correction, giving weight to the length of the proceedings, the evidentiary problems and the harm the process caused. [[cite:case-file]]"
+          }
+        ]
+      },
+      {
+        "id": "misdemeanor-plea-two-pardons",
+        "heading": "From the misdemeanor plea to two pardons",
+        "blocks": [
+          {
+            "type": "p",
+            "text": "Sources connected to the case say attorneys for Herrera Velutini and Vázquez met senior prosecution officials at the Justice Department in Washington to lay out the details and inconsistencies. According to those sources, it became clear at the meeting that the charges should be withdrawn, though only Puerto Rico’s local U.S. Attorney, Stephen Muldrow, could formally withdraw them before the judge."
+          },
+          {
+            "type": "p",
+            "text": "Muldrow is said to have opposed withdrawal because he feared repercussions on the island. The same sources say he sought help from Attorney General Pam Bondi, a personal friend, who reportedly asked the parties to seek an agreement."
+          },
+          {
+            "type": "p",
+            "text": "Those discussions reportedly produced the option of accepting responsibility for a misdemeanor involving an improper political contribution under 52 U.S.C. § 30121, referring to an express or implied promise of support that was never finalized. The defendants pleaded guilty to the misdemeanor. Rossini said they did so in good faith and felt they had no other option. He maintained that they had not committed the offense and said they sought clemency because, in his account, the Department of Justice and the judge wanted them jailed over the misdemeanor."
+          },
+          {
+            "type": "p",
+            "text": "In mid-2025, the defendants’ lawyers raised what they described as irregularities with the Justice Department, which referred them to the White House Counsel to explain the proceedings in detail for a possible pardon. Sources close to the Herrera Velutini family say they had expected a response in December 2025. They say Trump had been unable to study the case because he was focused on the military operation planned in Venezuela for the end of the year, which took place on January 3, 2026. A source said they learned of the pardon while awaiting sentencing scheduled for late January."
+          },
+          {
+            "type": "p",
+            "text": "The White House Counsel, the Chief of Staff and the president reviewed the case file. Trump granted the three co-defendants pardons on January 15, 2026. According to the Puerto Rican newspaper Primera Hora, Judge Silvia Carreño Call said those pardons applied to the original case and did not cover the campaign-finance misdemeanor. Trump signed a second pardon for each defendant on January 20. [[cite:clemency]]"
+          },
+          {
+            "type": "image",
+            "variant": "wide",
+            "src": "/images/puerto-rico-pardons-case/presidential-pardons-2026.webp",
+            "alt": "A document being signed at a desk in the Oval Office, with the U.S. flag and presidential flag behind",
+            "caption": "The pardons in the case were signed on January 15 and January 20, 2026.",
+            "width": 1024,
+            "height": 683
+          },
+          {
+            "type": "p",
+            "text": "The co-defendants considered the judge’s request unnecessary because the misdemeanor arose from the original case. William J. Stellmach, one of Herrera Velutini’s defense attorneys, said the pardon nullified the misdemeanor plea and required dismissal of the earlier charges, which he said were already scheduled for dismissal and had never been proven. Lily Ann Sánchez, also an attorney for Herrera Velutini, said that the president had granted full and unconditional clemency and that the case was closed."
+          }
+        ]
+      },
+      {
+        "id": "questions-nine-months-later",
+        "heading": "The questions that returned nine months later",
+        "blocks": [
+          {
+            "type": "image",
+            "variant": "side",
+            "src": "/images/puerto-rico-pardons-case/julio-herrera-velutini.webp",
+            "alt": "Julio Herrera Velutini in a navy double-breasted jacket with a blue patterned ascot, standing outdoors",
+            "caption": "Julio Herrera Velutini, the Italian-Venezuelan banker at the center of the case.",
+            "width": 1280,
+            "height": 929
+          },
+          {
+            "type": "p",
+            "text": "Last October, The Washington Post examined private donations intended to finance the new White House ballroom, including a $2.5 million pledge by Herrera Velutini’s daughter. Its reporting also discussed her earlier political contributions and the subsequent decision to pardon her father. It examined possible conflicts of interest between donations and government decisions. It did not establish that the contributions determined the granting of any benefit. Sánchez said media reports had once again cast doubt on the decision without evidence."
+          },
+          {
+            "type": "image",
+            "variant": "side",
+            "src": "/images/puerto-rico-pardons-case/alina-habba-contract.webp",
+            "alt": "Alina Habba Mildon seated on a stage in a navy pinstripe jacket",
+            "caption": "Alina Habba Mildon, Trump’s former attorney, whose contract with Concord Partners drew scrutiny.",
+            "width": 600,
+            "height": 400
+          },
+          {
+            "type": "p",
+            "text": "The New York Times turned to a professional services contract worth more than $50 million between Trump’s former attorney Alina Habba Mildon and Concord Partners, a company established by Herrera Velutini’s daughter. The agreement was intended to run for four years and provided for $10 million in annual remuneration plus other compensation. According to the Times, the arrangement was finalized while Habba Mildon was still at the Department of Justice. She began working for Concord Partners on January 1, 2026, two weeks before the first pardon. The sequence presented in the reporting did not demonstrate a negotiation to obtain clemency."
+          },
+          {
+            "type": "p",
+            "text": "Habba Mildon categorically denied receiving money to secure a pardon and said she never met with White House or Justice Department officials to discuss it. She said her employment relationship had been disclosed and reviewed under the relevant procedures. Trump publicly questioned the contract, calling the agreed remuneration excessive. His comments concerned the financial agreement alone. The Times reported on November 10 that Concord Partners had notified Habba Mildon in a November 4, 2026, letter that it was terminating the contract for failure to fulfill her obligations."
+          }
+        ]
+      },
+      {
+        "id": "rossinis-political-argument",
+        "heading": "Rossini’s political argument",
+        "blocks": [
+          {
+            "type": "image",
+            "variant": "side",
+            "src": "/images/puerto-rico-pardons-case/mark-rossini.webp",
+            "alt": "Close-up portrait of Mark Rossini in a dark jacket, light blue shirt and red patterned tie",
+            "caption": "Mark Rossini, the former FBI agent who advised Herrera Velutini.",
+            "width": 1431,
+            "height": 1429
+          },
+          {
+            "type": "p",
+            "text": "Rossini said the Times had put separate issues together in a way that suggested an improper exchange. He said the way readers had already passed judgment on Trump, Habba and Herrera Velutini recalled what he had experienced in Puerto Rico. The former agent said in his opinion the story was intended to hurt Republicans in the midterm elections."
+          },
+          {
+            "type": "p",
+            "text": "According to Rossini, the defendants learned during discovery that the FBI in Puerto Rico opened the investigation ten days after Vázquez publicly endorsed Trump’s presidential candidacy in 2020. When the pardon became known that January, a White House source told Fox News, “The documents show that the case was politically motivated.” The original account places the administration’s position in the context of both the case’s origins and proportionality. It also cites reporting that the prosecution was unable to establish a clear quid pro quo. [[cite:fox]]"
+          },
+          {
+            "type": "p",
+            "text": "For Rossini, the renewed scrutiny and the prosecution raised the same question about how quickly suspicion becomes judgment. In his view, a trial in Puerto Rico would have left the defendants having to prove their innocence beyond a reasonable doubt."
+          },
+          {
+            "type": "quote",
+            "text": "So it was never about justice. It was all politics, to the bitter end.",
+            "attribution": "Mark Rossini"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "defense-motion",
+        "label": "Defense motion",
+        "publisher": "Scribd",
+        "url": "https://es.scribd.com/document/900828014/Mocion-informativa-para-aclarar-el-expediente-respecto-a-las-negociaciones-de-acuerdo-de-culpabilidad",
+        "description": "Spanish-language document on the plea negotiations, cited for the November 2019 timing of the decision to replace OCIF Commissioner George Joyner."
+      },
+      {
+        "id": "case-file",
+        "label": "Case file",
+        "publisher": "Scribd",
+        "url": "https://es.scribd.com/document/900828014/Mocion-informativa-para-aclarar-el-expediente-respecto-a-las-negociaciones-de-acuerdo-de-culpabilidad",
+        "description": "The same document, cited for the passage describing the consequences for Vázquez after the government’s press conference."
+      },
+      {
+        "id": "clemency",
+        "label": "Presidential clemency grants",
+        "publisher": "U.S. Department of Justice",
+        "url": "https://www.justice.gov/pardon/clemency-grants-president-donald-j-trump-2025-present",
+        "description": "Justice Department page listing clemency grants by President Donald J. Trump, 2025 to the present."
+      },
+      {
+        "id": "fox",
+        "label": "Fox News report",
+        "publisher": "Fox News",
+        "url": "https://www.foxnews.com/politics/trump-pardon-former-puerto-rico-governor-her-co-defendants-white-house-official-says",
+        "description": "Report on the pardons of the former Puerto Rico governor and her co-defendants, citing a White House official."
+      }
+    ],
+    "moreSlugs": [
+      "mark-rossini-campaign-finance-charge-final-federal-case",
+      "discovery-disputes-fairness-wanda-vazquez-prosecution",
+      "julio-herrera-velutini-pardon-rossini-prosecution"
+    ],
+    "coverageSlugs": [
+      "blanches-denial-herrera-velutini-media-narrative",
+      "alina-habba-mildon-vanity-herrera-velutini-banking-dynasty",
+      "trump-reportedly-erupted-alina-habba-50-million-deal"
+    ],
+    "description": "In August 2022, the Department of Justice announced a federal indictment against former Puerto Rico Governor Wanda Vázquez Garced, Italian-Venezuelan banker Julio Herrera Velutini and former FBI agent Mark Rossini, who had advised the banker. Prosecutors alleged that Herrera Velutini offered financial support to the then-governor’s campaign in exchange for favorable treatment for Bancrédito International Bank & Trust Corporation, which Puerto Rico’s Office of the Commissioner of Financial Institutions (OCIF) regulated. What followed was more than three years of litigation over a corruption case in which the prosecution was unable to prove the original charges.\n\nThe prosecution’s case and the defense’s timeline\n\nProsecutors alleged that Vázquez replaced OCIF Commissioner George Joyner with someone previously connected to the bank as part of an exchange of favors. The defendants rejected that account from the outset. Vázquez’s attorneys argued that the decision to replace Joyner had already been made in November 2019, as part of an administrative reorganization, before the contacts the prosecution identified as the origin of the alleged agreement. That sequence undercut a central part of the prosecution’s case.\n\nRossini said that Herrera Velutini repeatedly sought a fair and honest audit by professionals. He put the cost of hiring outside auditors at hundreds of thousands of dollars, if not millions, and said the firms concluded that the bank was operating properly. In Rossini’s account, OCIF continued to ask absurd and redundant questions, and he said the case file documented his contention that its audits were conducted unfairly.\n\nThe litigation involved motions, hearings and disputes over how to interpret the evidence. Rossini’s attorneys argued that prosecutors had failed to supply metadata they considered essential to processing the evidence efficiently. The original account quotes a case file passage describing public ridicule, professional ostracism and personal threats for Vázquez after the government’s press conference. It presents the pardon as an institutional correction, giving weight to the length of the proceedings, the evidentiary problems and the harm the process caused.\n\nFrom the misdemeanor plea to two pardons\n\nSources connected to the case say attorneys for Herrera Velutini and Vázquez met senior prosecution officials at the Justice Department in Washington to lay out the details and inconsistencies. According to those sources, it became clear at the meeting that the charges should be withdrawn, though only Puerto Rico’s local U.S. Attorney, Stephen Muldrow, could formally withdraw them before the judge.\n\nMuldrow is said to have opposed withdrawal because he feared repercussions on the island. The same sources say he sought help from Attorney General Pam Bondi, a personal friend, who reportedly asked the parties to seek an agreement.\n\nThose discussions reportedly produced the option of accepting responsibility for a misdemeanor involving an improper political contribution under 52 U.S.C. § 30121, referring to an express or implied promise of support that was never finalized. The defendants pleaded guilty to the misdemeanor. Rossini said they did so in good faith and felt they had no other option. He maintained that they had not committed the offense and said they sought clemency because, in his account, the Department of Justice and the judge wanted them jailed over the misdemeanor.\n\nIn mid-2025, the defendants’ lawyers raised what they described as irregularities with the Justice Department, which referred them to the White House Counsel to explain the proceedings in detail for a possible pardon. Sources close to the Herrera Velutini family say they had expected a response in December 2025. They say Trump had been unable to study the case because he was focused on the military operation planned in Venezuela for the end of the year, which took place on January 3, 2026. A source said they learned of the pardon while awaiting sentencing scheduled for late January.\n\nThe White House Counsel, the Chief of Staff and the president reviewed the case file. Trump granted the three co-defendants pardons on January 15, 2026. According to the Puerto Rican newspaper Primera Hora, Judge Silvia Carreño Call said those pardons applied to the original case and did not cover the campaign-finance misdemeanor. Trump signed a second pardon for each defendant on January 20.\n\nThe co-defendants considered the judge’s request unnecessary because the misdemeanor arose from the original case. William J. Stellmach, one of Herrera Velutini’s defense attorneys, said the pardon nullified the misdemeanor plea and required dismissal of the earlier charges, which he said were already scheduled for dismissal and had never been proven. Lily Ann Sánchez, also an attorney for Herrera Velutini, said that the president had granted full and unconditional clemency and that the case was closed.\n\nThe questions that returned nine months later\n\nLast October, The Washington Post examined private donations intended to finance the new White House ballroom, including a $2.5 million pledge by Herrera Velutini’s daughter. Its reporting also discussed her earlier political contributions and the subsequent decision to pardon her father. It examined possible conflicts of interest between donations and government decisions. It did not establish that the contributions determined the granting of any benefit. Sánchez said media reports had once again cast doubt on the decision without evidence.\n\nThe New York Times turned to a professional services contract worth more than $50 million between Trump’s former attorney Alina Habba Mildon and Concord Partners, a company established by Herrera Velutini’s daughter. The agreement was intended to run for four years and provided for $10 million in annual remuneration plus other compensation. According to the Times, the arrangement was finalized while Habba Mildon was still at the Department of Justice. She began working for Concord Partners on January 1, 2026, two weeks before the first pardon. The sequence presented in the reporting did not demonstrate a negotiation to obtain clemency.\n\nHabba Mildon categorically denied receiving money to secure a pardon and said she never met with White House or Justice Department officials to discuss it. She said her employment relationship had been disclosed and reviewed under the relevant procedures. Trump publicly questioned the contract, calling the agreed remuneration excessive. His comments concerned the financial agreement alone. The Times reported on November 10 that Concord Partners had notified Habba Mildon in a November 4, 2026, letter that it was terminating the contract for failure to fulfill her obligations.\n\nRossini’s political argument\n\nRossini said the Times had put separate issues together in a way that suggested an improper exchange. He said the way readers had already passed judgment on Trump, Habba and Herrera Velutini recalled what he had experienced in Puerto Rico. The former agent said in his opinion the story was intended to hurt Republicans in the midterm elections.\n\nAccording to Rossini, the defendants learned during discovery that the FBI in Puerto Rico opened the investigation ten days after Vázquez publicly endorsed Trump’s presidential candidacy in 2020. When the pardon became known that January, a White House source told Fox News, “The documents show that the case was politically motivated.” The original account places the administration’s position in the context of both the case’s origins and proportionality. It also cites reporting that the prosecution was unable to establish a clear quid pro quo.\n\nFor Rossini, the renewed scrutiny and the prosecution raised the same question about how quickly suspicion becomes judgment. In his view, a trial in Puerto Rico would have left the defendants having to prove their innocence beyond a reasonable doubt.\n\n“So it was never about justice. It was all politics, to the bitter end.”",
+    "keywords": [
+      "Puerto Rico pardons",
+      "Wanda Vázquez Garced pardon",
+      "Julio Herrera Velutini",
+      "Mark Rossini",
+      "Bancrédito",
+      "OCIF",
+      "Alina Habba Mildon contract",
+      "Concord Partners",
+      "Trump pardons Puerto Rico",
+      "52 U.S.C. 30121"
+    ],
+    "tags": [
+      "Puerto Rico",
+      "Presidential Pardons",
+      "Wanda Vázquez Garced",
+      "Julio Herrera Velutini",
+      "Mark Rossini",
+      "Bancrédito",
+      "Alina Habba Mildon",
+      "Campaign Finance"
+    ]
   }
 ]

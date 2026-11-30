@@ -54,3 +54,23 @@ Image: public/images/wanda-vazquez-discovery-disputes-fairness-prosecution.webp 
 Sitemap: entry added to public/sitemap-client.xml
 Design follows AlinaturhanmildonArticlePage (breadcrumb bar, hero, at-a-glance band, sticky sidebar, numbered reference cards 1-4).
 Body text is Article 4 as supplied, with the [n] citation markers removed.
+
+
+---- Added: "The Puerto Rico corruption case behind the pardons under scrutiny" (PDF Version 1) ----
+Route: /puerto-rico/puerto-rico-corruption-case-behind-pardons-under-scrutiny/
+Component: src/components/PardonsScrutinyArticle.tsx (+ PardonsScrutinyArticle.module.css)
+Routing: src/app/[category]/[slug]/page.tsx checks articleType === "pardons-scrutiny" (metadata + render)
+Data: new entry (id 23) appended to public/data/puerto-rico.json (existing entries untouched)
+Header and footer: unchanged (they come from layout.tsx). No newsletter block.
+Title (55 chars): Puerto Rico Pardons: Corruption Case Under New Scrutiny
+Short description (151 chars) / meta description: same text
+Author: Roy J. Miles   Date: 2026-11-30   (change "author" / "date" in the JSON entry if needed)
+Images: public/images/puerto-rico-corruption-case-behind-pardons-under-scrutiny.webp (hero)
+        public/images/puerto-rico-pardons-case/*.webp (inline images and sidebar thumbnails)
+Text: PDF Version 1 wording kept. Only changes: "Habba Meldon" -> "Habba Mildon", "White House Council" -> "White House Counsel",
+      and the clause "identified as Max Rossini in the passage giving his interpretation of the coverage" removed.
+Inline links (from the PDF): Defense motion, Case file (Scribd), Presidential clemency grants (justice.gov), Fox News report.
+Sources block at the end of the article lists the same links.
+Sitemap: entry added to public/sitemap-client.xml
+
+Update: right column (people, case at a glance, related documents) is sticky on desktop (>=961px); static on tablet/mobile.

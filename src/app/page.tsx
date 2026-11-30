@@ -164,7 +164,7 @@ export default function Home() {
     <div className="container py-3 px-3 px-md-4 px-lg-1 mx-auto">
 
 
-      <NewsArticleComponent mainArticle={puertoricoData[20]} />
+      <NewsArticleComponent mainArticle={puertoricoData[21]} />
 
 
       <div className="row width-first justify-content-center">
@@ -251,13 +251,13 @@ export default function Home() {
       <div className="row width-first">
         <div className="col-lg-8">
           <NewsBus
-            title={puertoricoData[19].title}
-            shortdescription={puertoricoData[19].shortdescription ?? ''}
+            title={puertoricoData[20].title}
+            shortdescription={puertoricoData[20].shortdescription ?? ''}
             isPremium={true}
-            imageUrl={puertoricoData[19].image}
-            category={puertoricoData[19].category}
-            slug={puertoricoData[19].slug}
-            author={puertoricoData[19].author}
+            imageUrl={puertoricoData[20].image}
+            category={puertoricoData[20].category}
+            slug={puertoricoData[20].slug}
+            author={puertoricoData[20].author}
           />
           <NewsBus
             title={businessData[0].title}
