@@ -268,7 +268,6 @@ export default function Home() {
             slug={businessData[0].slug}
             author={businessData[0].author}
           />
-          {/* test */}
           <NewsBus
             title={politicsData[42].title}
             shortdescription={politicsData[42].shortdescription ?? ''}
