@@ -56,21 +56,28 @@ Design follows AlinaturhanmildonArticlePage (breadcrumb bar, hero, at-a-glance b
 Body text is Article 4 as supplied, with the [n] citation markers removed.
 
 
----- Added: "The Puerto Rico corruption case behind the pardons under scrutiny" (PDF Version 1) ----
-Route: /puerto-rico/puerto-rico-corruption-case-behind-pardons-under-scrutiny/
-Component: src/components/PardonsScrutinyArticle.tsx (+ PardonsScrutinyArticle.module.css)
-Routing: src/app/[category]/[slug]/page.tsx checks articleType === "pardons-scrutiny" (metadata + render)
-Data: new entry (id 23) appended to public/data/puerto-rico.json (existing entries untouched)
-Header and footer: unchanged (they come from layout.tsx). No newsletter block.
-Title (55 chars): Puerto Rico Pardons: Corruption Case Under New Scrutiny
-Short description (151 chars) / meta description: same text
-Author: Roy J. Miles   Date: 2026-11-30   (change "author" / "date" in the JSON entry if needed)
-Images: public/images/puerto-rico-corruption-case-behind-pardons-under-scrutiny.webp (hero)
-        public/images/puerto-rico-pardons-case/*.webp (inline images and sidebar thumbnails)
-Text: PDF Version 1 wording kept. Only changes: "Habba Meldon" -> "Habba Mildon", "White House Council" -> "White House Counsel",
-      and the clause "identified as Max Rossini in the passage giving his interpretation of the coverage" removed.
-Inline links (from the PDF): Defense motion, Case file (Scribd), Presidential clemency grants (justice.gov), Fox News report.
-Sources block at the end of the article lists the same links.
-Sitemap: entry added to public/sitemap-client.xml
+---- Replaced: Puerto Rico pardons article -> Lawfare Article 01 (Lawfare__Rossini.pdf) ----
+The previous article (puerto-rico-corruption-case-behind-pardons-under-scrutiny) was removed and replaced in the same JSON slot (id 23).
+Route: /politics/lawfare-argument-herrera-velutini-case-never-about-justice/
+Component: src/components/PardonsScrutinyArticle.tsx (+ .module.css), unchanged layout; articleType "pardons-scrutiny"
+Component additions: optional "ledeMore" paragraphs; inline markup [[link:id|text]] (linked text) and [[hl:text]] (bold, site accent #af262e)
+Title (53 chars): Herrera Velutini Case: The Lawfare Argument, Examined
+Short description / meta description (148 chars): The defense says the Herrera Velutini, Vazquez and Rossini prosecution was political. A closer look at the chronology, the plea and the two pardons.
+Headline: It Was Never About Justice, but About Politics: The Lawfare Argument in the Herrera Velutini Case
+Author: Roy J. Miles   Date: 2026-12-01
+Text: PDF Article 01 body kept; only change: second "White House Council" -> "White House Counsel".
+Formatting from the PDF: bold accent-colored sentence (FBI opened investigation ten days after the endorsement); inline links on
+"stated in a motion" (defense motion), "A White House source told Fox News" (Fox News) and "Trump granted pardons on January 15, 2026" (justice.gov).
+Images (public/images/):
+  herrera-velutini-rossini-vazquez-lawfare-case.webp (hero; the old hero renamed)
+  fbi-investigation-puerto-rico.webp, puerto-rico-federal-court-proceedings.webp, justice-department-herrera-velutini-case.webp (new uploads)
+  trump-herrera-velutini-presidential-pardons.webp (old presidential-pardons-2026.webp renamed)
+  alina-habba-contract-pardon-controversy.webp (old alina-habba-contract.webp renamed)
+Removed unused old images: puerto-rico-pardons-case/puerto-rico-capitol.webp, bancredito-financial-regulation.webp
+Sidebar people photos still come from public/images/puerto-rico-pardons-case/.
+Sitemap: old URL replaced by the new one.
 
-Update: right column (people, case at a glance, related documents) is sticky on desktop (>=961px); static on tablet/mobile.
+Category change: the Lawfare article now lives in the Politics category.
+- Entry removed from public/data/puerto-rico.json and appended to public/data/politics.json (index 43, category "politics", no id field like other politics entries).
+- Route, canonical URL, Open Graph section, JSON-LD articleSection, category pill and sitemap now follow the category (src/components/PardonsScrutinyArticle.tsx, src/app/[category]/[slug]/page.tsx, public/sitemap-client.xml).
+- Home page main article now reads politicsData[43] instead of puertoricoData[21] (src/app/page.tsx).

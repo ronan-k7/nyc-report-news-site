@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import styles from "./PardonsScrutinyArticle.module.css";
 import ArticleTags from "./ArticleTags";
+import { getCategorySlug } from "@/utils/categorySlug";
 import PardonsScrutinySidebar from "./PardonsScrutinySidebar";
 
 export interface PardonsSource {
@@ -39,6 +40,7 @@ export interface PardonsRelated {
 }
 
 export interface PardonsScrutinyData {
+  category: string;
   title: string;
   headline: string;
   slug: string;
@@ -52,6 +54,7 @@ export interface PardonsScrutinyData {
   imageCaption?: string;
   dek: string;
   lede: string;
+  ledeMore?: string[];
   keyPoints: { label: string; text: string }[];
   timeline: { date: string; text: string }[];
   people: { name: string; role: string; image: string; alt: string }[];
@@ -62,24 +65,37 @@ export interface PardonsScrutinyData {
   tags: string[];
 }
 
-/** Turns [[cite:id]] markers into small inline source links. */
+/**
+ * Inline markup inside paragraph text:
+ *   [[cite:id]]            small source label link
+ *   [[link:id|anchor]]     anchor text linked to a source URL
+ *   [[hl:text]]            bold text in the site accent color
+ */
 function renderText(text: string, sources: PardonsSource[]): ReactNode[] {
-  return text.split(/(\[\[cite:[a-z-]+\]\])/g).map((part, i) => {
-    const m = part.match(/^\[\[cite:([a-z-]+)\]\]$/);
-    if (!m) return part;
-    const src = sources.find((s) => s.id === m[1]);
-    if (!src) return null;
-    return (
-      <a
-        key={i}
-        className={styles.cite}
-        href={src.url}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        {src.label}
-      </a>
-    );
+  return text.split(/(\[\[(?:cite|link|hl):[^\]]*\]\])/g).map((part, i) => {
+    const cite = part.match(/^\[\[cite:([a-z-]+)\]\]$/);
+    if (cite) {
+      const src = sources.find((s) => s.id === cite[1]);
+      if (!src) return null;
+      return (
+        <a key={i} className={styles.cite} href={src.url} target="_blank" rel="noopener noreferrer">
+          {src.label}
+        </a>
+      );
+    }
+    const link = part.match(/^\[\[link:([a-z-]+)\|([^\]]*)\]\]$/);
+    if (link) {
+      const src = sources.find((s) => s.id === link[1]);
+      if (!src) return link[2];
+      return (
+        <a key={i} className={styles.inlineLink} href={src.url} target="_blank" rel="noopener noreferrer">
+          {link[2]}
+        </a>
+      );
+    }
+    const hl = part.match(/^\[\[hl:([^\]]*)\]\]$/);
+    if (hl) return <strong key={i} className={styles.mark}>{hl[1]}</strong>;
+    return part;
   });
 }
 
@@ -115,7 +131,9 @@ export default function PardonsScrutinyArticle({
   coverage: PardonsRelated[];
 }) {
   const site = "https://www.nycreport.org";
-  const url = `${site}/puerto-rico/${article.slug}/`;
+  const catSlug = getCategorySlug(article.category);
+  const catLabel = catSlug === "puerto-rico" ? "Puerto Rico" : catSlug.charAt(0).toUpperCase() + catSlug.slice(1);
+  const url = `${site}/${catSlug}/${article.slug}/`;
   const readingTime = Math.max(1, Math.ceil(article.description.split(/\s+/).length / 200));
   const published = new Date(`${article.date}T00:00:00Z`).toLocaleDateString("en-US", {
     year: "numeric",
@@ -132,7 +150,7 @@ export default function PardonsScrutinyArticle({
     alternativeHeadline: article.title,
     description: article.metaDescription,
     articleBody: article.description,
-    articleSection: "Puerto Rico",
+    articleSection: catLabel,
     keywords: [...article.keywords, ...article.tags].join(", "),
     datePublished: `${article.date}T00:00:00-05:00`,
     dateModified: `${article.date}T00:00:00-05:00`,
@@ -163,8 +181,8 @@ export default function PardonsScrutinyArticle({
         <article>
           <header className={styles.head}>
             <div className={styles.meta}>
-              <Link href="/puerto-rico" className={styles.pill}>
-                Puerto Rico
+              <Link href={`/${catSlug}`} className={styles.pill}>
+                {catLabel}
               </Link>
               <Link href="/roy-j-miles" className={styles.author}>
                 By {article.author}
@@ -191,6 +209,9 @@ export default function PardonsScrutinyArticle({
           <div className={styles.layout}>
             <div className={styles.main}>
               <p className={styles.lede}>{article.lede}</p>
+              {article.ledeMore?.map((t, i) => (
+                <p key={i} className={styles.ledeMore}>{t}</p>
+              ))}
 
               <section className={styles.keyPoints} aria-label="Key points">
                 <h2 className={styles.keyLabel}>Key points</h2>
@@ -321,7 +342,7 @@ export default function PardonsScrutinyArticle({
 
           <div className={styles.bottom}>
             <section className={styles.box}>
-              <h2 className={styles.boxHead}>More on Puerto Rico</h2>
+              <h2 className={styles.boxHead}>More on the Puerto Rico case</h2>
               <ul className={styles.bullets}>
                 {more.map((r) => (
                   <li key={r.slug}>

@@ -102,6 +102,10 @@
 .cite::before { content: "["; text-decoration: none; display: inline-block; }
 .cite::after { content: "]"; display: inline-block; }
 .cite:hover { color: #7d1a21; }
+.inlineLink { color: #af262e; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.inlineLink:hover { color: #7d1a21; }
+.mark { color: #af262e; font-weight: 700; }
+.ledeMore { font: 17px/1.72 Georgia, 'Times New Roman', serif; color: #26231e; margin: 0 0 22px; text-wrap: pretty; }
 
 .pullQuote {
   background: #fdeeee; border-left: 4px solid #af262e; border-radius: 0 4px 4px 0;

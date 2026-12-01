@@ -2446,7 +2446,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   if (article?.articleType === "pardons-scrutiny") {
-    const prUrl = `${siteUrl}/puerto-rico/${slug}/`;
+    const prUrl = `${siteUrl}/${category}/${slug}/`;
     const imageUrl = `${siteUrl}${article.image}`;
     return {
       title: { absolute: article.seoTitle ?? article.title },
@@ -2458,7 +2458,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
         title: article.seoTitle ?? article.title,
         description: article.metaDescription,
         url: prUrl, siteName: "NYC Report", type: "article",
-        publishedTime: `${article.date}T00:00:00-05:00`, section: "Puerto Rico",
+        publishedTime: `${article.date}T00:00:00-05:00`, section: capitalize(category),
         tags: article.tags,
         images: [{ url: imageUrl, width: 1672, height: 941, alt: article.alt }],
       },

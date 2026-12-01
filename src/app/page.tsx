@@ -164,7 +164,7 @@ export default function Home() {
     <div className="container py-3 px-3 px-md-4 px-lg-1 mx-auto">
 
 
-      <NewsArticleComponent mainArticle={puertoricoData[21]} />
+      <NewsArticleComponent mainArticle={politicsData[43]} />
 
 
       <div className="row width-first justify-content-center">
